@@ -1,10 +1,13 @@
 # ePortfolio - Kyla Gray
 ## Professional Self-Assessment
+Throughout my time in the computer science program at SNHU, I have developed my skills in collaboration, communication, and technical skills such as software engineering, working with databases, and security. Projects in courses such as mobile programming, software security, and system design and analysis have taught me how to make full-stack applications in order to be more employable in the computer science field. Specifically, This capstone class has taught me how to apply these skills in a professional environment. Being able to collaborate with teams through discussion, analyze and enhance older projects, and increase the efficiency of programs has improved my skills as a developer. 
+	For all three enhancements, I used my mobile app SkyScale. Initially, it only contained a login page, a dashboard to track current and target weight, and a logbook to see previous entries. After I made enhancements in the areas of software engineering, data structures and algorithms, and databases, the application now provides charts and statistics on a user’s progress, contains more maintainable and readable code, and has an improved query system to provide users with live data. 
+
 
 ## Code Review
 The artifact chosen for all three enhancements is a mobile app SkyScale. It was originally created for my mobile programming class. Before the enhancements, it only contained a dashboard to track current and target weight, and a logbook of previous weight entries. This is an initial review of that code to point out strengths, weaknesses, and opportunities for enhancements. 
 
-[View the code review] (https://youtu.be/g3c9ZZcFcuE)
+[View the code review](https://youtu.be/g3c9ZZcFcuE)
 
 
 ## Enhancement One - Software Engineering
