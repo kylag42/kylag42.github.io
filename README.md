@@ -2,7 +2,9 @@
 ## Professional Self-Assessment
 
 ## Code Review
-### The artifact chosen for all three enhancements is a mobile app SkyScale. It was originally created for my mobile programming class. Before the enhancements, it only contained a dashboard to track current and target weight, and a logbook of previous weight entries. This is an initial review of that code to point out strengths, weaknesses, and opportunities for enhancements. 
+The artifact chosen for all three enhancements is a mobile app SkyScale. It was originally created for my mobile programming class. Before the enhancements, it only contained a dashboard to track current and target weight, and a logbook of previous weight entries. This is an initial review of that code to point out strengths, weaknesses, and opportunities for enhancements. 
+
+[View the code review] (https://youtu.be/g3c9ZZcFcuE)
 
 
 ## Enhancement One - Software Engineering
